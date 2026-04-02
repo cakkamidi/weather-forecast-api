@@ -50,7 +50,11 @@ src/
 2. Install dependencies
    npm install
 
-3. Run development server
+3. Create `.env` file in root directory:
+   OPENWEATHER_API_KEY=your_api_key_here
+   PORT=3000
+
+4. Run development server
    npm run dev
 
 ---
